@@ -11,6 +11,7 @@
 [Linear Algebra Review and Reference](http://cs229.stanford.edu/section/cs229-linalg.pdf)
 
 ## Conferences
+[SIAM Conference On Applied Linear Algebra](https://www.siam.org/meetings/la15/)
 
 ## People and Labs
 [GILBERT STRANG](http://www-math.mit.edu/~gs/)
