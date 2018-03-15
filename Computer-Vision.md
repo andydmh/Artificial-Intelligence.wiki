@@ -16,9 +16,14 @@
 ## Cheat Sheets / Summaries
 
 ## Conferences
+[CVPR](http://cvpr2018.thecvf.com/)
 
 ## People and Labs
 [Center For Research In Computer Vision](http://crcv.ucf.edu/)
+
+[Stanford Vision Lab](http://vision.stanford.edu/)
+
+[NYU Laboratory For Computational Vision](http://www.cns.nyu.edu/~lcv/)
 
 ## Publications
 
