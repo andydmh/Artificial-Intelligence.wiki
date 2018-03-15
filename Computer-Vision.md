@@ -29,3 +29,5 @@
 ## Publications
 
 ## Code Libraries
+[OpenCV](https://opencv.org/)
+[OpenCV-Python](https://pypi.python.org/pypi/opencv-python)
