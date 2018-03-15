@@ -1,6 +1,7 @@
 # Reinforcement Learning Summary
 
 ## Courses
+[UC Berkeley CS 294: Deep Reinforcement Learning](http://rll.berkeley.edu/deeprlcourse/)
 
 ## Books
 
