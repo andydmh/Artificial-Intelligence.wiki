@@ -2,6 +2,7 @@
 
 ## Courses
 [Gilbert Strang MIT Course](https://ocw.mit.edu/courses/mathematics/18-06-linear-algebra-spring-2010/index.htm)
+
 [Udacity Linear Algebra Refresher](https://www.udacity.com/course/linear-algebra-refresher-course--ud953)
 
 ## Books
