@@ -17,6 +17,7 @@
 
 ## Conferences
 [CVPR](http://cvpr2018.thecvf.com/)
+
 [ICCV](http://iccv2017.thecvf.com/)
 
 ## People and Labs
@@ -27,6 +28,7 @@
 [NYU Laboratory For Computational Vision](http://www.cns.nyu.edu/~lcv/)
 
 ## Publications
+[Resent Vision Papers, Mainly Focused On Deep Learning](https://sites.google.com/site/ucfcscap6412/papers)
 
 ## Code Libraries
 [OpenCV](https://opencv.org/)
