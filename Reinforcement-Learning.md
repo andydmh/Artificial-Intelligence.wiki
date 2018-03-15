@@ -11,6 +11,7 @@
 
 ## People and Labs
 [OpenAI](https://openai.com/)
+
 [Pieter Abbeel ](https://people.eecs.berkeley.edu/~pabbeel/)
 
 ## Publications
