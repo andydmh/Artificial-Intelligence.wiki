@@ -3,6 +3,8 @@
 ## Courses
 [Stanford CS229](https://see.stanford.edu/course/cs229)
 
+[Oxford Machine Learning](https://www.cs.ox.ac.uk/people/nando.defreitas/machinelearning/)
+
 [Coursera Machine Learning](https://www.coursera.org/learn/machine-learning)
 
 [Udacity Machine Learning](https://www.udacity.com/course/intro-to-machine-learning--ud120)
@@ -15,6 +17,9 @@
 
 
 ## Cheat Sheets / Summaries
+[PCA Tutorial](https://arxiv.org/pdf/1404.1100.pdf)
+
+[t-SNE](http://www.cs.toronto.edu/~hinton/absps/tsne.pdf)
 
 ## Conferences
 
