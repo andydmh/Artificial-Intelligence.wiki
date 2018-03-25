@@ -12,6 +12,7 @@
 ## Books
 
 ## Cheat Sheets / Summaries
+[Github Repo Summary](https://github.com/aikorea/awesome-rl#lectures)
 
 ## Conferences
 
