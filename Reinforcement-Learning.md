@@ -3,6 +3,8 @@
 ## Courses
 [UC Berkeley CS 294: Deep Reinforcement Learning](http://rll.berkeley.edu/deeprlcourse/)
 
+[Udacity Reinforcement Learning](https://www.udacity.com/course/reinforcement-learning--ud600)
+
 ## Books
 
 ## Cheat Sheets / Summaries
