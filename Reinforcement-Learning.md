@@ -3,6 +3,10 @@
 ## Courses
 [UC Berkeley CS 294: Deep Reinforcement Learning](http://rll.berkeley.edu/deeprlcourse/)
 
+[Deep RL Bootcamp](https://www.youtube.com/watch?v=qaMdN6LS9rA&list=PLCJPYIcPhgPAiiBjjVxi5St_lC_cXHFCK)
+
+[MIT Deep RL](https://www.youtube.com/watch?v=xWe58WGWmlk)
+
 [Udacity Reinforcement Learning](https://www.udacity.com/course/reinforcement-learning--ud600)
 
 ## Books
