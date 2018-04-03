@@ -3,6 +3,8 @@
 ## Courses
 [Statistics 110: Probability](https://projects.iq.harvard.edu/stat110/home)
 
+[Probabilistic Systems Analysis and Applied Probability](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/calendar/)
+
 ## Books
 
 ## Cheat Sheets / Summaries
