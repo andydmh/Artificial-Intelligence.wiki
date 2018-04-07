@@ -11,8 +11,15 @@
 
 ## Books
 
+[Reinforcement Learning An Introduction](https://mitpress.mit.edu/books/reinforcement-learning)
+
+[Neuro-Dynamic Programming](http://www.athenasc.com/ndpbook.html)
+
+
 ## Cheat Sheets / Summaries
 [Github Repo Summary](https://github.com/aikorea/awesome-rl#lectures)
+
+[Reinforcement Learning Online](http://web.mst.edu/~gosavia/rl_website.html)
 
 ## Conferences
 
