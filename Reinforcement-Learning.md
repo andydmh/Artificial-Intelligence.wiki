@@ -29,6 +29,7 @@
 [Pieter Abbeel ](https://people.eecs.berkeley.edu/~pabbeel/)
 
 ## Publications
+[Playing Atari with Deep Reinforcement Learning](https://arxiv.org/pdf/1312.5602.pdf)
 
 ## Code Libraries
 [OpenAI Gym](https://gym.openai.com/)
