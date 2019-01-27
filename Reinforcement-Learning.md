@@ -30,6 +30,7 @@
 
 ## Publications
 [Playing Atari with Deep Reinforcement Learning](https://arxiv.org/pdf/1312.5602.pdf)
+[Papers Collection](https://github.com/andrewliao11/Deep-Reinforcement-Learning-Survey/blob/master/Reinforcement-Learning-Papers.md)
 
 ## Code Libraries
 [OpenAI Gym](https://gym.openai.com/)
